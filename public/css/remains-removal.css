@@ -1,0 +1,21 @@
+.phase-space {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+.toggle-button {
+    background-color: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.toggle-button:hover {
+    color: #007bff;
+}
+.table-space {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}

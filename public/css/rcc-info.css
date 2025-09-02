@@ -1,0 +1,329 @@
+/* General reset and layout styling */
+/* Header Section */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+.header-title h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.header-user-icon {
+    margin-right: 20px;
+}
+
+.header-user-icon .fa-regular {
+    width: 40px;
+    height: 40px;
+    font-size: 1.8rem;
+}
+
+/* Main Layout */
+.main-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Section */
+.sidebar {
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    height: 100vh; /* Full height */
+    border-right: 2px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-menu {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    padding: 15px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.menu-item.active {
+    font-weight: bold;
+    background-color: #e9ecef;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item i {
+    margin-right: 10px;
+    color: black;
+}
+
+.menu-item:hover {
+    background-color: #e2e6ea;
+    font-weight: bold;
+}
+
+/* RCC Details Section */
+.rcc-details-section {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    flex-grow: 1;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* RCC Details Header */
+.rcc-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.rcc-details-header h2 {
+    font-size: 1.5rem;
+}
+
+/* Tabs */
+.tab-container {
+    display: flex;
+}
+
+.tab {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    margin-left: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.tab.active {
+    background-color: #ddd;
+    font-weight: bold;
+}
+
+.tab:hover {
+    background-color: #e2e6ea;
+}
+
+/* Overview Section */
+
+.map-legend-section {
+    margin-bottom: 20px;
+    
+}
+
+h3,
+.map-legend-section h3 {
+    font-size: 1.2rem;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.map-placeholder,
+.legend-placeholder {
+    width: 300%;             /* Full width of the parent container */
+    max-width: 1000px;         /* Optional: Set a max width for the container */
+    height: 200px;            /* Fixed height for the container */
+    overflow: hidden;         /* Prevent overflow */
+    margin: 0 auto;           /* Center the container */
+}
+
+.map-placeholder img,
+.legend-placeholder img {
+    width: 100%;              /* Ensure the image takes up the full width */
+    height: 100%;             /* Ensure the image takes up the full height */
+    object-fit: cover;        /* Fill the container, cropping if necessary */
+    border-radius: 5px;
+}
+
+/* Adjusting only the map section */
+.map-placeholder {
+    width: 100%;                /* Full width of the parent container */
+    max-width: 1000px;           /* Set a max width specifically for the map */
+    height: 400px;              /* Height adjusted for the map */
+    margin: 0 auto;             /* Center the container */
+    display: flex;              /* Flexbox to center the content */
+    justify-content: center;    /* Center horizontally */
+    align-items: center;        /* Center vertically */
+}
+
+.map-placeholder img {
+    max-width: 100%;            /* Ensure the image never exceeds the container's width */
+    max-height: 100%;           /* Ensure the image never exceeds the container's height */
+    object-fit: cover;          /* Cover the container with the image */
+    border-radius: 5px;
+}
+
+/* Contact Info */
+.contact-info-section {
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.contact-info-section p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Edit Section */
+.edit-map-section,
+.edit-legend-section,
+.edit-contact-info-section {
+    margin-bottom: 20px;
+}
+
+.edit-map-section h3,
+.edit-legend-section h3,
+.edit-contact-info-section h3 {
+    font-size: 1.2rem;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.upload-label {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+input[type="file"] {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    font-size: 1rem;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Save Changes Button Section */
+.save-changes-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.save-changes-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.save-changes-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Dropdown Menu Styling */
+.menu-item.has-dropdown {
+    position: relative;
+    cursor: pointer;
+}
+
+.menu-item.has-dropdown .dropdown-menu {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    background-color: #f8f9fa;
+    border: 1px solid #ccc;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    display: none;
+}
+
+.menu-item.has-dropdown .dropdown-menu li {
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.menu-item.has-dropdown .dropdown-menu li:hover {
+    background-color: #e2e6ea;
+}
+
+.menu-item.has-dropdown .dropdown-menu li a {
+    text-decoration: none;
+    color: #333;
+}
+
+.menu-item.has-dropdown .dropdown-arrow {
+    margin-left: auto;
+    transition: transform 0.3s;
+}
+
+/* Rotate the arrow when the dropdown is active */
+.menu-item.has-dropdown.active .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.menu-item.has-dropdown .dropdown-menu {
+    display: none;
+    background-color: #f8f9fa;
+    padding: 10px;
+    position: absolute;
+    z-index: 10;
+    left: 0;
+    top: 100%;
+    border: 1px solid #ccc;
+}
+
+.menu-item.has-dropdown.active .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 5px 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #e2e6ea;
+    color: #000;
+}

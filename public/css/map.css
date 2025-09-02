@@ -1,0 +1,157 @@
+/* Container for the map */
+.map-container {
+    position: relative;
+    width: 85%;
+    height: 90%; /* Full height of the viewport */
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: #e0e0e0;
+}
+
+.custom-map {
+    width: 100%;
+    height: 100%; /* Full height of the container */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* Scale the image to cover the container */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    cursor: grab;
+    overflow: hidden; /* Ensure no scrollbar appears when panning */
+    user-select: none; /* Prevent text/image selection while dragging */
+}
+
+.download-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 8px 12px;
+    background-color: white;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.zoom-controls {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column; /* Stack the + and - buttons vertically */
+}
+
+.zoom-controls button {
+    width: 55px;
+    height: 55px;
+    font-size: 25px;
+    margin: 1px 0;  /* Space between buttons */
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-legend-section {
+    background-color: #d3d3d3;
+    padding: 10px;
+    border: 1px solid #999;
+    position: relative;
+    width: 85%; /* Adjust this value as needed */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.map-legend-image {
+    width: 100%;            /* Full width */
+    height: 40%;          /* Set a fixed height for the container */
+    display: flex;          /* Flexbox to center content */
+    justify-content: center; /* Center the image horizontally */
+    align-items: center;     /* Center the image vertically */
+    overflow: hidden;       /* Hide any overflowed part of the image */
+    background-color: #d3d3d3; /* Optional: background color for the container */
+}
+
+.map-legend-image img {
+    width: 100%;            /* Ensure the image takes up the full width */
+    height: 100%;           /* Ensure the image takes up the full height */
+    object-fit: cover;      /* Cover the container without distorting the image */
+    display: block;
+}
+
+/* Styling for buttons */
+button:focus {
+    outline: none;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+    
+}
+
+.quick-links-section {
+    background-color: #f9f9f9;
+}
+
+.quick-links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three columns for the grid */
+    grid-gap: 20px; /* Space between grid items */
+    max-width: 1000px;
+    margin: 0 auto; /* Center the grid */
+}
+
+.quick-link-item {
+    background-color: #e0e0e0; /* Light gray background for the items */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Slight shadow */
+    display: flex;
+    flex-direction: column; /* Ensure content stacks vertically */
+    justify-content: space-between;
+    height: 100%; /* Make each box the same height */
+}
+
+.quick-link-item img {
+    width: 100%;
+    height: 150px; /* Fix the image height */
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.link-description {
+    font-size: 15px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.quick-link-btn {
+    display: inline-block;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    transition: background-color 0.3s ease;
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .quick-links-grid {
+        grid-template-columns: repeat(2, 1fr); /* Two columns for smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+    .quick-links-grid {
+        grid-template-columns: 1fr; /* One column for very small screens */
+    }
+}

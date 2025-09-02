@@ -1,0 +1,37 @@
+
+/* Image Styling */
+img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Carousel navigation buttons */
+#prev-discover {
+    left: -50px;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 40px;
+    right: 30px;
+    display: none; /* Initially hidden */
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 2000; /* Ensure it stays above other elements */
+    font-size: 18px;
+}
+
+.scroll-to-top:hover {
+    background-color: #0056b3;
+}
+ img {
+    max-width: 100%;
+    height: auto; /* Make sure the image is responsive */
+}
